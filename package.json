@@ -1,6 +1,6 @@
 {
   "name": "korean-google-media-search",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "키워드로 이미지·뉴스·쇼핑·지도 장소를 검색하고 검색 순위를 확인하는 Node.js 라이브러리 | Search images, news, shopping and map places by keyword and check Google search rankings.",
   "keywords": [
     "korean",
