@@ -1,0 +1,55 @@
+{
+  "name": "korean-google-media-search",
+  "version": "1.0.0",
+  "description": "키워드로 이미지·뉴스·쇼핑·지도 장소를 검색하고 검색 순위를 확인하는 Node.js 라이브러리 | Search images, news, shopping and map places by keyword and check Google search rankings.",
+  "keywords": [
+    "korean",
+    "korea",
+    "image-search",
+    "news-search",
+    "shopping-search",
+    "maps-search",
+    "rank-check",
+    "이미지검색",
+    "뉴스검색",
+    "쇼핑검색",
+    "지도장소검색",
+    "검색순위확인",
+    "키워드순위",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/google_image_search?utm_source=npm&utm_medium=lib&utm_campaign=korean-google-media-search",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-google-media-search.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-google-media-search/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
